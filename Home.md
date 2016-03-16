@@ -1,6 +1,8 @@
-## Testing in Alpine Linux
+## Running clitest tests in Alpine Linux (Busybox)
 
-As we don't have Perl installed in Alpine by default, create a fake `/bin/perl` and ignore some Perl-related tests with `--skip`.
+Alpine runs `ash`, which is a minimal shell with POSIX compatibility.
+
+As we don't have Perl installed in Alpine by default, just create a fake `/bin/perl` and ignore some Perl-related tests with `--skip`.
 
 ```bash
 cd clitest-repo
